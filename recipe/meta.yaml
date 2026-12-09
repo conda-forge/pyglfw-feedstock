@@ -1,6 +1,6 @@
 {% set name = "pyGLFW" %}
 {% set pypi_name = "glfw" %}
-{% set version = "2.11.0" %}
+{% set version = "2.11.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ pypi_name[0] }}/{{ pypi_name }}/{{ pypi_name }}-{{ version }}.tar.gz
-  sha256: 4bd3a462ed02ae25455dceaeb76d154faf08b48962c0cb2cf685419a34a71305
+  sha256: 2f5ed28b393f01437af3a1c105c8746ef08e2d6081c9f017c7e1c17439ab2592
 
 build:
   number: 0
